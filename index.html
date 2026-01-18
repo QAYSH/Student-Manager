@@ -1,0 +1,234 @@
+
+"use client";
+
+import React from "react";
+import Image from "next/image";
+import FeatureCards from "@/components/marketing/not-doing-enough/FeaturesSection";
+
+const SqueezePage1 = () => {
+  // Get current year for footer
+  const currentYear = new Date().getFullYear();
+
+  return (
+    <div className="min-h-screen bg-white">
+      {/* ===== HEADER SECTION ===== */}
+      <header className="pt-8 pb-6 md:pt-12 md:pb-8">
+        <div className="max-w-7xl mx-auto px-[15px] md:px-[100px] lg:px-[120px] flex justify-center">
+          <Image
+            src="/icons/logo-svg.svg"
+            alt="DeenAI"
+            width={180.5}
+            height={75}
+            priority
+          />
+        </div>
+      </header>
+
+      {/* ===== HERO SECTION ===== */}
+      <section className="py-6 md:py-12">
+        <div className="max-w-7xl mx-auto px-[15px] md:px-[100px] lg:px-[120px]">
+          {/* Main Heading */}
+          <h1 className="text-[32px] md:text-[48px] lg:text-[56px] font-bold text-center text-[#3C3A35] leading-[110%] mb-4 md:mb-6">
+            Build The Relationship You&apos;ve Always Wanted With Allah
+          </h1>
+
+          {/* Subheading */}
+          <p className="text-[18px] md:text-[20px] text-center text-[#737373] max-w-3xl mx-auto mb-8 md:mb-12">
+            A gentle, judgment-free space to deepen your faith, ask questions, and grow spiritually at your own pace.
+          </p>
+
+          {/* App Store Buttons */}
+          <div className="flex flex-row gap-4 justify-center mb-12 md:mb-20">
+            <a
+              href="https://play.google.com/store/apps/details?id=net.emerj.deenai"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="h-14"
+            >
+              <Image
+                src="/landing/playstore.svg"
+                alt="Get it on Google Play"
+                width={200}
+                height={90}
+                className="cursor-pointer"
+              />
+            </a>
+
+            <a
+              href="https://testflight.apple.com/join/hUqju4Sp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Image
+                src="/landing/appStore.svg"
+                alt="Download on the App Store"
+                width={200}
+                height={90}
+                className="cursor-pointer"
+              />
+            </a>
+          </div>
+
+          {/* Phone Mockup */}
+          <div className="flex items-center justify-center">
+            <Image
+              src="/squeeze-far/mockup.png"
+              alt="DeenAI App Preview"
+              width={620}
+              height={735}
+              className="w-full max-w-[320px] md:max-w-[420px] lg:max-w-[620px]"
+              priority
+            />
+          </div>
+        </div>
+      </section>
+
+      {/* ===== CONTENT SECTION (Image + Text) ===== */}
+     <section className="py-12 md:py-20 bg-[#FFFF]">
+  <div className="max-w-7xl mx-auto px-[15px] md:px-[100px] lg:px-[120px]">
+    <div className="flex flex-col lg:flex-row items-center gap-8 md:gap-12">
+      {/* Image - Bottom on mobile, Left on desktop */}
+      <div className=" w-full lg:w-1/2 order-2 lg:order-1">
+        <div className="relative w-full h-[400px] md:h-[500px] rounded-2xl overflow-hidden">
+          <Image
+            src="/squeeze-far/maryam.png"
+            alt="Spiritual journey"
+            fill
+            className="object-contain"
+            sizes="(max-width: 768px) 100vw, 50vw"
+          />
+        </div>
+      </div>
+
+      {/* Text Content - Top on mobile, Right on desktop */}
+      <div className="lg:w-1/2 order-1 lg:order-2">
+        <h2 className="text-[28px] md:text-[30px] font-bold text-[#3C3A35] mb-6">
+          More Than An App. A Companion for Your Spiritual Journey.
+        </h2>
+        
+        <p className="text-[#3C3A35] mb-6">
+          Deen AI is a safe, judgment-free space designed to help you:
+        </p>
+
+        <ul className="space-y-4 mb-6">
+          <li className="flex items-start">
+            <span className="text-[#3C3A35] mr-2">•</span>
+            <span className="text-[#3C3A35]">Reconnect with Allah at your own pace</span>
+          </li>
+          <li className="flex items-start">
+            <span className="text-[#3C3A35] mr-2">•</span>
+            <span className="text-[#3C3A35]">Find authentic Islamic answers when you need them</span>
+          </li>
+          <li className="flex items-start">
+            <span className="text-[#3C3A35] mr-2">•</span>
+            <span className="text-[#3C3A35]">Build sustainable worship habits that actually stick</span>
+          </li>
+          <li className="flex items-start">
+            <span className="text-[#3C3A35] mr-2">•</span>
+            <span className="text-[#3C3A35]">Grow in your deen without pressure, guilt, or overwhelm</span>
+          </li>
+        </ul>
+
+        <p className="text-[#3C3A35] text-sm md:text-base">
+  Think of it as your faith companion—always there, never judging, genuinely helpful.
+</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+      {/* ===== FEATURES SECTION ===== */}
+      <FeatureCards />
+
+      {/* ===== CTA SECTION ===== */}
+      <section className="relative py-20 md:py-32">
+        {/* Background Image */}
+        <div className="absolute inset-0 z-0">
+          <Image
+            src="/squeeze-far/buildcta.jpg"
+            alt="Background"
+            fill
+            className="object-cover"
+            priority
+          />
+          {/* Overlay */}
+          <div className="absolute inset-0 bg-black/50"></div>
+        </div>
+
+        {/* Content */}
+        <div className="relative z-10 max-w-7xl mx-auto px-[15px] md:px-[100px] lg:px-[120px] text-center">
+          <h2 className="text-[32px] md:text-[48px] font-bold text-white mb-6 md:mb-8">
+            YOUR JOURNEY BEGINS TODAY
+          </h2>
+          
+          <p className="text-[18px] md:text-[20px] text-white mb-6 max-w-3xl mx-auto">
+            A lot of Muslims are already using Deen AI to rebuild, strengthen and deepen their relationship with Allah.
+          </p>
+          
+          <p className="text-[20px] md:text-[24px] text-white font-semibold mb-10 md:mb-12 max-w-2xl mx-auto">
+            You don&apos;t need to do this alone. You don&apos;t need to be perfect. You just need to begin
+          </p>
+
+          {/* App Store Buttons */}
+          <div className="flex flex-row gap-4 justify-center">
+            <a
+              href="https://play.google.com/store/apps/details?id=net.emerj.deenai"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="h-14"
+            >
+              <Image
+                src="/squeeze-far/whiteplaystore.png"
+                alt="Get it on Google Play"
+                width={200}
+                height={90}
+                className="cursor-pointer"
+              />
+            </a>
+
+            <a
+              href="https://testflight.apple.com/join/hUqju4Sp"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <Image
+                src="/squeeze-far/whiteapplestore.png"
+                alt="Download on the App Store"
+                width={200}
+                height={90}
+                className="cursor-pointer"
+              />
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* ===== FOOTER ===== */}
+      <footer className="bg-black py-8 md:py-12">
+        <div className="max-w-7xl mx-auto px-[15px] md:px-[100px] lg:px-[120px]">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+            {/* Logo */}
+            <div className="flex justify-center md:justify-start">
+              <Image
+                src="/squeeze-far/footer-logo2.svg"
+                alt="DeenAI"
+                width={350.5}
+                height={150}
+                className="brightness-0 invert"
+              />
+            </div>
+
+            {/* Copyright */}
+            <div className="text-white text-center md:text-right">
+              <p className="text-sm md:text-base">
+                All rights reserved © {currentYear}
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
+};
+
+export default SqueezePage1;
