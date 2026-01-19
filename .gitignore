@@ -1,0 +1,11 @@
+# Security: Ignore the file containing the API Key
+.env
+
+# Python: Ignore temporary cache files and virtual environments
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Data: Ignore any local user-specific data
+data/*.json
